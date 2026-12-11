@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #111827;
+    color: white;
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 250px;
+    background: #0b1220;
+    padding: 30px 20px;
+}
+
+.sidebar h2 {
+    color: #60a5fa;
+    margin-bottom: 15px;
+}
+
+.sidebar p {
+    color: #9ca3af;
+    margin-bottom: 35px;
+}
+
+nav a {
+    display: block;
+    color: #d1d5db;
+    text-decoration: none;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+nav a:hover {
+    background: #263449;
+    color: white;
+}
+
+.main-content {
+    flex: 1;
+    padding: 40px;
+}
+
+.main-content h1 {
+    margin-bottom: 35px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.card, .task, .meetings {
+    background: #1f2937;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    color: #9ca3af;
+    font-size: 15px;
+}
+
+.card h2 {
+    color: #34d399;
+    margin-top: 15px;
+}
+
+.task p, .meetings p {
+    color: #d1d5db;
+    margin-top: 15px;
+}
+
+.task h2, .meetings h2 {
+    color: #60a5fa;
+}
+
+@media (max-width: 700px) {
+    body {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .main-content {
+        padding: 20px;
+    }
+}
