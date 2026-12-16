@@ -40,3 +40,12 @@ function toggle() {
         content.style.display = "none";
     }
 }
+window.onload = function() {
+    let savedName = localStorage.getItem("username");
+
+    if (savedName) {
+        document.getElementById("name").value = savedName;
+        document.getElementById("content").textContent =
+            "Welcome back, " + savedName + "!";
+    }
+};
