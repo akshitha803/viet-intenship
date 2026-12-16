@@ -100,4 +100,42 @@ nav a:hover {
     .main-content {
         padding: 20px;
     }
+button {
+    background: blue;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+button:hover {
+    background: green;
+}
+input {
+    padding: 10px;
+    border: 2px solid blue;
+    border-radius: 8px;
+}
+input:focus {
+    border-color: green;
+    outline: none;
+}
+button {
+    cursor: pointer;
+    transition: 0.3s;
+}
+button:active {
+    transform: scale(0.95);
+}
+button:focus {
+    outline: 2px solid yellow;
+}
+button:disabled {
+    background: gray;
+    cursor: not-allowed;
+}
+button:active {
+    opacity: 0.8;
+}
+button:hover {
+    transform: translateY(-2px);
 }
