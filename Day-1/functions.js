@@ -7,4 +7,4 @@ function add(a, b) {
 }
 
 console.log(greet("Akshitha"));
-console.log(add(10, 20));
+console.log(add(10, 20))
