@@ -1,3 +1,5 @@
+export {};
+"use strict";
 function addTaskDay1() {
     const input = document.getElementById("taskInput");
     const taskList = document.getElementById("taskList");
@@ -23,4 +25,3 @@ function submitFormDay1() {
         localStorage.setItem("username", name);
     }
 }
-export {};

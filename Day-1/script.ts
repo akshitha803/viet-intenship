@@ -1,4 +1,4 @@
-export {};
+
   function addTaskDay1(): void {
   const input = document.getElementById("taskInput") as HTMLInputElement;
   const taskList = document.getElementById("taskList") as HTMLElement;
