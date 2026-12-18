@@ -1,49 +1,26 @@
-// Click
-function clickMe() {
-    alert("Button clicked!");
+function addTaskDay1() {
+    const input = document.getElementById("taskInput");
+    const taskList = document.getElementById("taskList");
+    if (input.value.trim() === "") {
+        alert("Please enter a task");
+        return;
+    }
+    const li = document.createElement("li");
+    li.textContent = input.value;
+    taskList.appendChild(li);
+    input.value = "";
 }
-
-// Form
-{
-    let name = document.getElementById("name").value;
-    localStorage.setItem("name", name);
-    alert("Saved!");
+function toggleContent() {
+    const x = document.getElementById("content");
+    x.style.display = x.style.display === "none" ? "block" : "none";
 }
-
-// Show and Hide
-function toggle() {
-    let x = document.getElementById("content");
-    x.style.display =
-        x.style.display === "none" ? "block" : "none";
-}
-
-
-function submitForm() {
-    let name = document.getElementById("name").value;
-
+function submitFormDay1() {
+    const name = document.getElementById("name").value;
     if (name === "") {
         alert("Please enter your name");
-    } else {
+    }
+    else {
         localStorage.setItem("username", name);
-        alert("Name saved successfully!");
     }
 }
-
-function toggle() {
-    let content = document.getElementById("content");
-
-    if (content.style.display === "none") {
-        content.style.display = "block";
-    } else {
-        content.style.display = "none";
-    }
-}
-window.onload = function() {
-    let savedName = localStorage.getItem("username");
-
-    if (savedName) {
-        document.getElementById("name").value = savedName;
-        document.getElementById("content").textContent =
-            "Welcome back, " + savedName + "!";
-    }
-};
+export {};
