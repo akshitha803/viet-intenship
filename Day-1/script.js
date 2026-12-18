@@ -4,7 +4,7 @@ function clickMe() {
 }
 
 // Form
-function submitForm() {
+{
     let name = document.getElementById("name").value;
     localStorage.setItem("name", name);
     alert("Saved!");
@@ -16,9 +16,7 @@ function toggle() {
     x.style.display =
         x.style.display === "none" ? "block" : "none";
 }
-function clickMe() {
-    alert("Button clicked successfully!");
-}
+
 
 function submitForm() {
     let name = document.getElementById("name").value;
