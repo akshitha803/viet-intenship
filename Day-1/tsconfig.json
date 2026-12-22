@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+
+    "outDir": ".",
+    "strict": false
+  },
+  "include": ["script.ts"]
+}
